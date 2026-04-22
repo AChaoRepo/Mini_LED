@@ -1,0 +1,1325 @@
+﻿[
+    {
+        "index":  1,
+        "oid":  "7ce861b567",
+        "source_relative":  "annotation/project-batch1/videos/s_i10_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  25052039,
+        "dest_name":  "game_gameplayqa_001_s_i10_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  2,
+        "oid":  "55f5d425ca",
+        "source_relative":  "annotation/project-batch1/videos/s_i11_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  5909815,
+        "dest_name":  "game_gameplayqa_002_s_i11_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  3,
+        "oid":  "9b212107dc",
+        "source_relative":  "annotation/project-batch1/videos/s_i17_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  7823610,
+        "dest_name":  "game_gameplayqa_003_s_i17_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  4,
+        "oid":  "a912872b66",
+        "source_relative":  "annotation/project-batch1/videos/s_i18_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  10079172,
+        "dest_name":  "game_gameplayqa_004_s_i18_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  5,
+        "oid":  "7b21a09229",
+        "source_relative":  "annotation/project-batch1/videos/s_i19_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  12058037,
+        "dest_name":  "game_gameplayqa_005_s_i19_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  6,
+        "oid":  "65e741a5e5",
+        "source_relative":  "annotation/project-batch1/videos/s_i1_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  10642286,
+        "dest_name":  "game_gameplayqa_006_s_i1_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  7,
+        "oid":  "2c5d313504",
+        "source_relative":  "annotation/project-batch1/videos/s_i20_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  4915023,
+        "dest_name":  "game_gameplayqa_007_s_i20_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  8,
+        "oid":  "84c9b0550a",
+        "source_relative":  "annotation/project-batch1/videos/s_i21_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  9873992,
+        "dest_name":  "game_gameplayqa_008_s_i21_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  9,
+        "oid":  "b82207d344",
+        "source_relative":  "annotation/project-batch1/videos/s_i22_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  13664412,
+        "dest_name":  "game_gameplayqa_009_s_i22_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  10,
+        "oid":  "c6cf14f906",
+        "source_relative":  "annotation/project-batch1/videos/s_i23_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  14935218,
+        "dest_name":  "game_gameplayqa_010_s_i23_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  11,
+        "oid":  "13873fc8ae",
+        "source_relative":  "annotation/project-batch1/videos/s_i24_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  18676896,
+        "dest_name":  "game_gameplayqa_011_s_i24_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  12,
+        "oid":  "abd8173d57",
+        "source_relative":  "annotation/project-batch1/videos/s_i25_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  10069192,
+        "dest_name":  "game_gameplayqa_012_s_i25_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  13,
+        "oid":  "a34b445bdf",
+        "source_relative":  "annotation/project-batch1/videos/s_i27_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  14368750,
+        "dest_name":  "game_gameplayqa_013_s_i27_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  14,
+        "oid":  "d3cb1797fb",
+        "source_relative":  "annotation/project-batch1/videos/s_i28_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  14427169,
+        "dest_name":  "game_gameplayqa_014_s_i28_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  15,
+        "oid":  "2cd9c7266d",
+        "source_relative":  "annotation/project-batch1/videos/s_i29_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  20819907,
+        "dest_name":  "game_gameplayqa_015_s_i29_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  16,
+        "oid":  "86f458b6f6",
+        "source_relative":  "annotation/project-batch1/videos/s_i2_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  28534525,
+        "dest_name":  "game_gameplayqa_016_s_i2_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  17,
+        "oid":  "ce8d99ffb9",
+        "source_relative":  "annotation/project-batch1/videos/s_i30_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  14900768,
+        "dest_name":  "game_gameplayqa_017_s_i30_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  18,
+        "oid":  "b7949d74f0",
+        "source_relative":  "annotation/project-batch1/videos/s_i31_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  4957914,
+        "dest_name":  "game_gameplayqa_018_s_i31_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  19,
+        "oid":  "3f70b735ca",
+        "source_relative":  "annotation/project-batch1/videos/s_i32_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  12672051,
+        "dest_name":  "game_gameplayqa_019_s_i32_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  20,
+        "oid":  "dd3f4ce492",
+        "source_relative":  "annotation/project-batch1/videos/s_i33_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  23052828,
+        "dest_name":  "game_gameplayqa_020_s_i33_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  21,
+        "oid":  "e96d5a781b",
+        "source_relative":  "annotation/project-batch1/videos/s_i34_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  33996271,
+        "dest_name":  "game_gameplayqa_021_s_i34_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  22,
+        "oid":  "d70cd33c11",
+        "source_relative":  "annotation/project-batch1/videos/s_i35_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  26208945,
+        "dest_name":  "game_gameplayqa_022_s_i35_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  23,
+        "oid":  "7c6933984d",
+        "source_relative":  "annotation/project-batch1/videos/s_i36_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  15881953,
+        "dest_name":  "game_gameplayqa_023_s_i36_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  24,
+        "oid":  "03c807f61e",
+        "source_relative":  "annotation/project-batch1/videos/s_i37_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  14169362,
+        "dest_name":  "game_gameplayqa_024_s_i37_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  25,
+        "oid":  "70be793c11",
+        "source_relative":  "annotation/project-batch1/videos/s_i38_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  12419931,
+        "dest_name":  "game_gameplayqa_025_s_i38_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  26,
+        "oid":  "d88b9c834e",
+        "source_relative":  "annotation/project-batch1/videos/s_i39_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  32102852,
+        "dest_name":  "game_gameplayqa_026_s_i39_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  27,
+        "oid":  "d887413578",
+        "source_relative":  "annotation/project-batch1/videos/s_i3_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  22068911,
+        "dest_name":  "game_gameplayqa_027_s_i3_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  28,
+        "oid":  "2e58ef77a4",
+        "source_relative":  "annotation/project-batch1/videos/s_i40_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  31526660,
+        "dest_name":  "game_gameplayqa_028_s_i40_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  29,
+        "oid":  "c8064c0a82",
+        "source_relative":  "annotation/project-batch1/videos/s_i41_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  19670708,
+        "dest_name":  "game_gameplayqa_029_s_i41_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  30,
+        "oid":  "e714c2b090",
+        "source_relative":  "annotation/project-batch1/videos/s_i42_v1_Cyberpunk2077_RppDnxJacCc.mp4",
+        "source_size":  6711987,
+        "dest_name":  "game_gameplayqa_030_s_i42_v1_Cyberpunk2077_RppDnxJacCc.mp4"
+    },
+    {
+        "index":  31,
+        "oid":  "6d9a46895e",
+        "source_relative":  "annotation/project-batch1/videos/s_i43_v1_Cyberpunk2077_RppDnxJacCc.mp4",
+        "source_size":  5286180,
+        "dest_name":  "game_gameplayqa_031_s_i43_v1_Cyberpunk2077_RppDnxJacCc.mp4"
+    },
+    {
+        "index":  32,
+        "oid":  "4118b1668c",
+        "source_relative":  "annotation/project-batch1/videos/s_i44_v1_Cyberpunk2077_RppDnxJacCc.mp4",
+        "source_size":  8045986,
+        "dest_name":  "game_gameplayqa_032_s_i44_v1_Cyberpunk2077_RppDnxJacCc.mp4"
+    },
+    {
+        "index":  33,
+        "oid":  "38977f7473",
+        "source_relative":  "annotation/project-batch1/videos/s_i45_v1_Cyberpunk2077_RppDnxJacCc.mp4",
+        "source_size":  14268048,
+        "dest_name":  "game_gameplayqa_033_s_i45_v1_Cyberpunk2077_RppDnxJacCc.mp4"
+    },
+    {
+        "index":  34,
+        "oid":  "978a171faf",
+        "source_relative":  "annotation/project-batch1/videos/s_i46_v1_Cyberpunk2077_RppDnxJacCc.mp4",
+        "source_size":  9481195,
+        "dest_name":  "game_gameplayqa_034_s_i46_v1_Cyberpunk2077_RppDnxJacCc.mp4"
+    },
+    {
+        "index":  35,
+        "oid":  "187a028673",
+        "source_relative":  "annotation/project-batch1/videos/s_i47_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  17951314,
+        "dest_name":  "game_gameplayqa_035_s_i47_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  36,
+        "oid":  "3ffa96c574",
+        "source_relative":  "annotation/project-batch1/videos/s_i48_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  19761848,
+        "dest_name":  "game_gameplayqa_036_s_i48_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  37,
+        "oid":  "cadbf8bf9f",
+        "source_relative":  "annotation/project-batch1/videos/s_i49_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  18245994,
+        "dest_name":  "game_gameplayqa_037_s_i49_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  38,
+        "oid":  "bf381ad480",
+        "source_relative":  "annotation/project-batch1/videos/s_i4_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  6196616,
+        "dest_name":  "game_gameplayqa_038_s_i4_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  39,
+        "oid":  "a26519289f",
+        "source_relative":  "annotation/project-batch1/videos/s_i50_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  21082505,
+        "dest_name":  "game_gameplayqa_039_s_i50_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  40,
+        "oid":  "e6332838d7",
+        "source_relative":  "annotation/project-batch1/videos/s_i51_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  19492033,
+        "dest_name":  "game_gameplayqa_040_s_i51_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  41,
+        "oid":  "818cbc03d8",
+        "source_relative":  "annotation/project-batch1/videos/s_i52_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  16311878,
+        "dest_name":  "game_gameplayqa_041_s_i52_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  42,
+        "oid":  "240f9c686f",
+        "source_relative":  "annotation/project-batch1/videos/s_i53_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  22997320,
+        "dest_name":  "game_gameplayqa_042_s_i53_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  43,
+        "oid":  "90c20ec036",
+        "source_relative":  "annotation/project-batch1/videos/s_i54_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  28144410,
+        "dest_name":  "game_gameplayqa_043_s_i54_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  44,
+        "oid":  "f2a9e558b5",
+        "source_relative":  "annotation/project-batch1/videos/s_i55_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  25779203,
+        "dest_name":  "game_gameplayqa_044_s_i55_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  45,
+        "oid":  "c8ec93e35b",
+        "source_relative":  "annotation/project-batch1/videos/s_i5_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  7016659,
+        "dest_name":  "game_gameplayqa_045_s_i5_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  46,
+        "oid":  "cc5802b701",
+        "source_relative":  "annotation/project-batch1/videos/s_i6_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  16134504,
+        "dest_name":  "game_gameplayqa_046_s_i6_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  47,
+        "oid":  "2bdcd857fa",
+        "source_relative":  "annotation/project-batch1/videos/s_i7_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  18650893,
+        "dest_name":  "game_gameplayqa_047_s_i7_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  48,
+        "oid":  "f5aeb672ac",
+        "source_relative":  "annotation/project-batch1/videos/s_i8_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  20866719,
+        "dest_name":  "game_gameplayqa_048_s_i8_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  49,
+        "oid":  "f156c235e6",
+        "source_relative":  "annotation/project-batch1/videos/s_i9_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  21750993,
+        "dest_name":  "game_gameplayqa_049_s_i9_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  50,
+        "oid":  "c069b5344c",
+        "source_relative":  "annotation/project-batch2/videos/s_i10_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  37227100,
+        "dest_name":  "game_gameplayqa_050_s_i10_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  51,
+        "oid":  "910b5494fe",
+        "source_relative":  "annotation/project-batch2/videos/s_i11_v1_Cyberpunk2077_RppDnxJacCc.mp4",
+        "source_size":  12348374,
+        "dest_name":  "game_gameplayqa_051_s_i11_v1_Cyberpunk2077_RppDnxJacCc.mp4"
+    },
+    {
+        "index":  52,
+        "oid":  "75b1539170",
+        "source_relative":  "annotation/project-batch2/videos/s_i12_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  21900374,
+        "dest_name":  "game_gameplayqa_052_s_i12_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  53,
+        "oid":  "b72855e204",
+        "source_relative":  "annotation/project-batch2/videos/s_i13_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  20393239,
+        "dest_name":  "game_gameplayqa_053_s_i13_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  54,
+        "oid":  "7cdb438b46",
+        "source_relative":  "annotation/project-batch2/videos/s_i14_v1_EldenRing_bg8i4CvE74M.mp4",
+        "source_size":  19804663,
+        "dest_name":  "game_gameplayqa_054_s_i14_v1_EldenRing_bg8i4CvE74M.mp4"
+    },
+    {
+        "index":  55,
+        "oid":  "5858740db4",
+        "source_relative":  "annotation/project-batch2/videos/s_i15_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  16718658,
+        "dest_name":  "game_gameplayqa_055_s_i15_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  56,
+        "oid":  "d21a3ee815",
+        "source_relative":  "annotation/project-batch2/videos/s_i16_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  18938095,
+        "dest_name":  "game_gameplayqa_056_s_i16_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  57,
+        "oid":  "9980f2cf54",
+        "source_relative":  "annotation/project-batch2/videos/s_i17_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  12834479,
+        "dest_name":  "game_gameplayqa_057_s_i17_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  58,
+        "oid":  "49e1200ef1",
+        "source_relative":  "annotation/project-batch2/videos/s_i18_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  9031466,
+        "dest_name":  "game_gameplayqa_058_s_i18_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  59,
+        "oid":  "b98a00114d",
+        "source_relative":  "annotation/project-batch2/videos/s_i19_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  8551168,
+        "dest_name":  "game_gameplayqa_059_s_i19_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  60,
+        "oid":  "f747bcd682",
+        "source_relative":  "annotation/project-batch2/videos/s_i20_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  10718606,
+        "dest_name":  "game_gameplayqa_060_s_i20_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  61,
+        "oid":  "b71075f8de",
+        "source_relative":  "annotation/project-batch2/videos/s_i21_v1_Minecraft_HSwGH710EgA.mp4",
+        "source_size":  10713255,
+        "dest_name":  "game_gameplayqa_061_s_i21_v1_Minecraft_HSwGH710EgA.mp4"
+    },
+    {
+        "index":  62,
+        "oid":  "5d16f14fda",
+        "source_relative":  "annotation/project-batch2/videos/s_i22_v1_NoManSky_DTPv1z9M41c.mp4",
+        "source_size":  18649652,
+        "dest_name":  "game_gameplayqa_062_s_i22_v1_NoManSky_DTPv1z9M41c.mp4"
+    },
+    {
+        "index":  63,
+        "oid":  "ad2b55de50",
+        "source_relative":  "annotation/project-batch2/videos/s_i23_v1_NoManSky_DTPv1z9M41c.mp4",
+        "source_size":  6591840,
+        "dest_name":  "game_gameplayqa_063_s_i23_v1_NoManSky_DTPv1z9M41c.mp4"
+    },
+    {
+        "index":  64,
+        "oid":  "0e87a8a325",
+        "source_relative":  "annotation/project-batch2/videos/s_i24_v1_NoManSky_DTPv1z9M41c.mp4",
+        "source_size":  18209103,
+        "dest_name":  "game_gameplayqa_064_s_i24_v1_NoManSky_DTPv1z9M41c.mp4"
+    },
+    {
+        "index":  65,
+        "oid":  "b5d25b0866",
+        "source_relative":  "annotation/project-batch2/videos/s_i25_v1_NoManSky_DTPv1z9M41c.mp4",
+        "source_size":  26005324,
+        "dest_name":  "game_gameplayqa_065_s_i25_v1_NoManSky_DTPv1z9M41c.mp4"
+    },
+    {
+        "index":  66,
+        "oid":  "57a215b601",
+        "source_relative":  "annotation/project-batch2/videos/s_i26_v1_NoManSky_DTPv1z9M41c.mp4",
+        "source_size":  17445584,
+        "dest_name":  "game_gameplayqa_066_s_i26_v1_NoManSky_DTPv1z9M41c.mp4"
+    },
+    {
+        "index":  67,
+        "oid":  "1456fe8459",
+        "source_relative":  "annotation/project-batch2/videos/s_i27_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  7750948,
+        "dest_name":  "game_gameplayqa_067_s_i27_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  68,
+        "oid":  "23e9474708",
+        "source_relative":  "annotation/project-batch2/videos/s_i28_v1_Valheim_RNTAle714nY.mp4",
+        "source_size":  19245216,
+        "dest_name":  "game_gameplayqa_068_s_i28_v1_Valheim_RNTAle714nY.mp4"
+    },
+    {
+        "index":  69,
+        "oid":  "60458f58d1",
+        "source_relative":  "annotation/project-batch2/videos/s_i6_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  16658369,
+        "dest_name":  "game_gameplayqa_069_s_i6_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  70,
+        "oid":  "c766215557",
+        "source_relative":  "annotation/project-batch2/videos/s_i7_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  29959126,
+        "dest_name":  "game_gameplayqa_070_s_i7_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  71,
+        "oid":  "1daf276c7c",
+        "source_relative":  "annotation/project-batch2/videos/s_i8_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  27590049,
+        "dest_name":  "game_gameplayqa_071_s_i8_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  72,
+        "oid":  "ef2327beb5",
+        "source_relative":  "annotation/project-batch2/videos/s_i9_v1_Apex_m2oaUiUe83U.mp4",
+        "source_size":  28709270,
+        "dest_name":  "game_gameplayqa_072_s_i9_v1_Apex_m2oaUiUe83U.mp4"
+    },
+    {
+        "index":  73,
+        "oid":  "9a0442dbb8",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i001_v0_cs2_76561198031855817.mp4",
+        "source_size":  24291273,
+        "dest_name":  "game_gameplayqa_073_cs_i001_v0_cs2_76561198031855817.mp4"
+    },
+    {
+        "index":  74,
+        "oid":  "6407193955",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i001_v1_cs2_76561198102774990.mp4",
+        "source_size":  65757210,
+        "dest_name":  "game_gameplayqa_074_cs_i001_v1_cs2_76561198102774990.mp4"
+    },
+    {
+        "index":  75,
+        "oid":  "97ae33762b",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i001_v2_cs2_76561198196014826.mp4",
+        "source_size":  45267335,
+        "dest_name":  "game_gameplayqa_075_cs_i001_v2_cs2_76561198196014826.mp4"
+    },
+    {
+        "index":  76,
+        "oid":  "826dfce02c",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i001_v3_cs2_76561198255977403.mp4",
+        "source_size":  37886682,
+        "dest_name":  "game_gameplayqa_076_cs_i001_v3_cs2_76561198255977403.mp4"
+    },
+    {
+        "index":  77,
+        "oid":  "1032ce001b",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i001_v4_cs2_76561199800071844.mp4",
+        "source_size":  57466644,
+        "dest_name":  "game_gameplayqa_077_cs_i001_v4_cs2_76561199800071844.mp4"
+    },
+    {
+        "index":  78,
+        "oid":  "25c772719f",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i002_v0_cs2_76561198050437265.mp4",
+        "source_size":  54850042,
+        "dest_name":  "game_gameplayqa_078_cs_i002_v0_cs2_76561198050437265.mp4"
+    },
+    {
+        "index":  79,
+        "oid":  "dfc8806728",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i002_v1_cs2_76561198330371934.mp4",
+        "source_size":  54203629,
+        "dest_name":  "game_gameplayqa_079_cs_i002_v1_cs2_76561198330371934.mp4"
+    },
+    {
+        "index":  80,
+        "oid":  "0229371af2",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i002_v2_cs2_76561198411172003.mp4",
+        "source_size":  43571604,
+        "dest_name":  "game_gameplayqa_080_cs_i002_v2_cs2_76561198411172003.mp4"
+    },
+    {
+        "index":  81,
+        "oid":  "7de1dcbe86",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i002_v3_cs2_76561198881777905.mp4",
+        "source_size":  63425785,
+        "dest_name":  "game_gameplayqa_081_cs_i002_v3_cs2_76561198881777905.mp4"
+    },
+    {
+        "index":  82,
+        "oid":  "f47623c0d1",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i002_v4_cs2_76561198928226333.mp4",
+        "source_size":  13652835,
+        "dest_name":  "game_gameplayqa_082_cs_i002_v4_cs2_76561198928226333.mp4"
+    },
+    {
+        "index":  83,
+        "oid":  "8f153e721d",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i003_v0_cs2_76561198031855817.mp4",
+        "source_size":  43893866,
+        "dest_name":  "game_gameplayqa_083_cs_i003_v0_cs2_76561198031855817.mp4"
+    },
+    {
+        "index":  84,
+        "oid":  "7009d19c5b",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i003_v1_cs2_76561198102774990.mp4",
+        "source_size":  7426438,
+        "dest_name":  "game_gameplayqa_084_cs_i003_v1_cs2_76561198102774990.mp4"
+    },
+    {
+        "index":  85,
+        "oid":  "abd5011d84",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i003_v2_cs2_76561198196014826.mp4",
+        "source_size":  31687637,
+        "dest_name":  "game_gameplayqa_085_cs_i003_v2_cs2_76561198196014826.mp4"
+    },
+    {
+        "index":  86,
+        "oid":  "da3bb59e90",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i003_v3_cs2_76561198255977403.mp4",
+        "source_size":  11457954,
+        "dest_name":  "game_gameplayqa_086_cs_i003_v3_cs2_76561198255977403.mp4"
+    },
+    {
+        "index":  87,
+        "oid":  "da7b986156",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i003_v4_cs2_76561199800071844.mp4",
+        "source_size":  48187117,
+        "dest_name":  "game_gameplayqa_087_cs_i003_v4_cs2_76561199800071844.mp4"
+    },
+    {
+        "index":  88,
+        "oid":  "53fb8284cf",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i004_v0_cs2_76561198050437265.mp4",
+        "source_size":  11392638,
+        "dest_name":  "game_gameplayqa_088_cs_i004_v0_cs2_76561198050437265.mp4"
+    },
+    {
+        "index":  89,
+        "oid":  "51386067c5",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i004_v1_cs2_76561198330371934.mp4",
+        "source_size":  18397155,
+        "dest_name":  "game_gameplayqa_089_cs_i004_v1_cs2_76561198330371934.mp4"
+    },
+    {
+        "index":  90,
+        "oid":  "04e9bba736",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i004_v2_cs2_76561198411172003.mp4",
+        "source_size":  11121082,
+        "dest_name":  "game_gameplayqa_090_cs_i004_v2_cs2_76561198411172003.mp4"
+    },
+    {
+        "index":  91,
+        "oid":  "caeec39993",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i004_v3_cs2_76561198881777905.mp4",
+        "source_size":  40996415,
+        "dest_name":  "game_gameplayqa_091_cs_i004_v3_cs2_76561198881777905.mp4"
+    },
+    {
+        "index":  92,
+        "oid":  "722447d391",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i004_v4_cs2_76561198928226333.mp4",
+        "source_size":  8678675,
+        "dest_name":  "game_gameplayqa_092_cs_i004_v4_cs2_76561198928226333.mp4"
+    },
+    {
+        "index":  93,
+        "oid":  "4c03ebe8c1",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i005_v0_cs2_76561198031855817.mp4",
+        "source_size":  14228691,
+        "dest_name":  "game_gameplayqa_093_cs_i005_v0_cs2_76561198031855817.mp4"
+    },
+    {
+        "index":  94,
+        "oid":  "1f31c86bd1",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i005_v1_cs2_76561198102774990.mp4",
+        "source_size":  12793121,
+        "dest_name":  "game_gameplayqa_094_cs_i005_v1_cs2_76561198102774990.mp4"
+    },
+    {
+        "index":  95,
+        "oid":  "1e78fdcc53",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i005_v2_cs2_76561198196014826.mp4",
+        "source_size":  23681569,
+        "dest_name":  "game_gameplayqa_095_cs_i005_v2_cs2_76561198196014826.mp4"
+    },
+    {
+        "index":  96,
+        "oid":  "5516e6e988",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i005_v3_cs2_76561198255977403.mp4",
+        "source_size":  16645612,
+        "dest_name":  "game_gameplayqa_096_cs_i005_v3_cs2_76561198255977403.mp4"
+    },
+    {
+        "index":  97,
+        "oid":  "846d547cb0",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i005_v4_cs2_76561199800071844.mp4",
+        "source_size":  18751367,
+        "dest_name":  "game_gameplayqa_097_cs_i005_v4_cs2_76561199800071844.mp4"
+    },
+    {
+        "index":  98,
+        "oid":  "9b7301b213",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i006_v0_cs2_76561198050437265.mp4",
+        "source_size":  18878841,
+        "dest_name":  "game_gameplayqa_098_cs_i006_v0_cs2_76561198050437265.mp4"
+    },
+    {
+        "index":  99,
+        "oid":  "f54ca5e2af",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i006_v1_cs2_76561198330371934.mp4",
+        "source_size":  20404659,
+        "dest_name":  "game_gameplayqa_099_cs_i006_v1_cs2_76561198330371934.mp4"
+    },
+    {
+        "index":  100,
+        "oid":  "2f56c407ea",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i006_v2_cs2_76561198411172003.mp4",
+        "source_size":  24530747,
+        "dest_name":  "game_gameplayqa_100_cs_i006_v2_cs2_76561198411172003.mp4"
+    },
+    {
+        "index":  101,
+        "oid":  "c3d28a578c",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i006_v3_cs2_76561198881777905.mp4",
+        "source_size":  23448520,
+        "dest_name":  "game_gameplayqa_101_cs_i006_v3_cs2_76561198881777905.mp4"
+    },
+    {
+        "index":  102,
+        "oid":  "b19209a0f1",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i006_v4_cs2_76561198928226333.mp4",
+        "source_size":  13576686,
+        "dest_name":  "game_gameplayqa_102_cs_i006_v4_cs2_76561198928226333.mp4"
+    },
+    {
+        "index":  103,
+        "oid":  "41fe55cb82",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i007_v0_cs2_76561198031855817.mp4",
+        "source_size":  17102589,
+        "dest_name":  "game_gameplayqa_103_cs_i007_v0_cs2_76561198031855817.mp4"
+    },
+    {
+        "index":  104,
+        "oid":  "9dabf0f46f",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i007_v1_cs2_76561198102774990.mp4",
+        "source_size":  49902311,
+        "dest_name":  "game_gameplayqa_104_cs_i007_v1_cs2_76561198102774990.mp4"
+    },
+    {
+        "index":  105,
+        "oid":  "277fce093a",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i007_v2_cs2_76561198196014826.mp4",
+        "source_size":  26047495,
+        "dest_name":  "game_gameplayqa_105_cs_i007_v2_cs2_76561198196014826.mp4"
+    },
+    {
+        "index":  106,
+        "oid":  "417a77e144",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i007_v3_cs2_76561198255977403.mp4",
+        "source_size":  21658643,
+        "dest_name":  "game_gameplayqa_106_cs_i007_v3_cs2_76561198255977403.mp4"
+    },
+    {
+        "index":  107,
+        "oid":  "442ef084e4",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i007_v4_cs2_76561199800071844.mp4",
+        "source_size":  25065857,
+        "dest_name":  "game_gameplayqa_107_cs_i007_v4_cs2_76561199800071844.mp4"
+    },
+    {
+        "index":  108,
+        "oid":  "8f2019cc14",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i008_v0_cs2_76561198050437265.mp4",
+        "source_size":  48178718,
+        "dest_name":  "game_gameplayqa_108_cs_i008_v0_cs2_76561198050437265.mp4"
+    },
+    {
+        "index":  109,
+        "oid":  "78dba2a4bf",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i008_v1_cs2_76561198330371934.mp4",
+        "source_size":  23068605,
+        "dest_name":  "game_gameplayqa_109_cs_i008_v1_cs2_76561198330371934.mp4"
+    },
+    {
+        "index":  110,
+        "oid":  "535b5499f6",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i008_v2_cs2_76561198411172003.mp4",
+        "source_size":  46405557,
+        "dest_name":  "game_gameplayqa_110_cs_i008_v2_cs2_76561198411172003.mp4"
+    },
+    {
+        "index":  111,
+        "oid":  "e00d18b101",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i008_v3_cs2_76561198881777905.mp4",
+        "source_size":  17499366,
+        "dest_name":  "game_gameplayqa_111_cs_i008_v3_cs2_76561198881777905.mp4"
+    },
+    {
+        "index":  112,
+        "oid":  "eeee645cf9",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i008_v4_cs2_76561198928226333.mp4",
+        "source_size":  21783467,
+        "dest_name":  "game_gameplayqa_112_cs_i008_v4_cs2_76561198928226333.mp4"
+    },
+    {
+        "index":  113,
+        "oid":  "6fa9c7c16c",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i009_v0_cs2_76561198031855817.mp4",
+        "source_size":  34921969,
+        "dest_name":  "game_gameplayqa_113_cs_i009_v0_cs2_76561198031855817.mp4"
+    },
+    {
+        "index":  114,
+        "oid":  "223a6a5b55",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i009_v1_cs2_76561198102774990.mp4",
+        "source_size":  38764565,
+        "dest_name":  "game_gameplayqa_114_cs_i009_v1_cs2_76561198102774990.mp4"
+    },
+    {
+        "index":  115,
+        "oid":  "cbcdb8b6d8",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i009_v2_cs2_76561198196014826.mp4",
+        "source_size":  32850598,
+        "dest_name":  "game_gameplayqa_115_cs_i009_v2_cs2_76561198196014826.mp4"
+    },
+    {
+        "index":  116,
+        "oid":  "82f6e4398b",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i009_v3_cs2_76561198255977403.mp4",
+        "source_size":  22947468,
+        "dest_name":  "game_gameplayqa_116_cs_i009_v3_cs2_76561198255977403.mp4"
+    },
+    {
+        "index":  117,
+        "oid":  "b2df92d4c9",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i009_v4_cs2_76561199800071844.mp4",
+        "source_size":  10827462,
+        "dest_name":  "game_gameplayqa_117_cs_i009_v4_cs2_76561199800071844.mp4"
+    },
+    {
+        "index":  118,
+        "oid":  "5bf988498f",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i010_v0_cs2_76561198050437265.mp4",
+        "source_size":  30849151,
+        "dest_name":  "game_gameplayqa_118_cs_i010_v0_cs2_76561198050437265.mp4"
+    },
+    {
+        "index":  119,
+        "oid":  "8c1bef5680",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i010_v1_cs2_76561198330371934.mp4",
+        "source_size":  26069283,
+        "dest_name":  "game_gameplayqa_119_cs_i010_v1_cs2_76561198330371934.mp4"
+    },
+    {
+        "index":  120,
+        "oid":  "390f6cd793",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i010_v2_cs2_76561198411172003.mp4",
+        "source_size":  24122696,
+        "dest_name":  "game_gameplayqa_120_cs_i010_v2_cs2_76561198411172003.mp4"
+    },
+    {
+        "index":  121,
+        "oid":  "67f5ce133b",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i010_v3_cs2_76561198881777905.mp4",
+        "source_size":  27385226,
+        "dest_name":  "game_gameplayqa_121_cs_i010_v3_cs2_76561198881777905.mp4"
+    },
+    {
+        "index":  122,
+        "oid":  "c05f331007",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i010_v4_cs2_76561198928226333.mp4",
+        "source_size":  23977509,
+        "dest_name":  "game_gameplayqa_122_cs_i010_v4_cs2_76561198928226333.mp4"
+    },
+    {
+        "index":  123,
+        "oid":  "f415134297",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i011_v0_cs2_76561198031855817.mp4",
+        "source_size":  18755374,
+        "dest_name":  "game_gameplayqa_123_cs_i011_v0_cs2_76561198031855817.mp4"
+    },
+    {
+        "index":  124,
+        "oid":  "0f02fc21d3",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i011_v1_cs2_76561198102774990.mp4",
+        "source_size":  54513163,
+        "dest_name":  "game_gameplayqa_124_cs_i011_v1_cs2_76561198102774990.mp4"
+    },
+    {
+        "index":  125,
+        "oid":  "7fde556177",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i011_v2_cs2_76561198196014826.mp4",
+        "source_size":  57448656,
+        "dest_name":  "game_gameplayqa_125_cs_i011_v2_cs2_76561198196014826.mp4"
+    },
+    {
+        "index":  126,
+        "oid":  "790aae84b8",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i011_v3_cs2_76561198255977403.mp4",
+        "source_size":  64188460,
+        "dest_name":  "game_gameplayqa_126_cs_i011_v3_cs2_76561198255977403.mp4"
+    },
+    {
+        "index":  127,
+        "oid":  "6dbc8fde63",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i011_v4_cs2_76561199800071844.mp4",
+        "source_size":  47535819,
+        "dest_name":  "game_gameplayqa_127_cs_i011_v4_cs2_76561199800071844.mp4"
+    },
+    {
+        "index":  128,
+        "oid":  "d9fd0202ae",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i012_v0_cs2_76561198050437265.mp4",
+        "source_size":  37340234,
+        "dest_name":  "game_gameplayqa_128_cs_i012_v0_cs2_76561198050437265.mp4"
+    },
+    {
+        "index":  129,
+        "oid":  "e79bc7016e",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i012_v1_cs2_76561198330371934.mp4",
+        "source_size":  54851709,
+        "dest_name":  "game_gameplayqa_129_cs_i012_v1_cs2_76561198330371934.mp4"
+    },
+    {
+        "index":  130,
+        "oid":  "1538e893c0",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i012_v2_cs2_76561198411172003.mp4",
+        "source_size":  18378713,
+        "dest_name":  "game_gameplayqa_130_cs_i012_v2_cs2_76561198411172003.mp4"
+    },
+    {
+        "index":  131,
+        "oid":  "8891413417",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i012_v3_cs2_76561198881777905.mp4",
+        "source_size":  16156751,
+        "dest_name":  "game_gameplayqa_131_cs_i012_v3_cs2_76561198881777905.mp4"
+    },
+    {
+        "index":  132,
+        "oid":  "9da834a855",
+        "source_relative":  "annotation/project-cs-multi-batch1/videos/cs_i012_v4_cs2_76561198928226333.mp4",
+        "source_size":  22629167,
+        "dest_name":  "game_gameplayqa_132_cs_i012_v4_cs2_76561198928226333.mp4"
+    },
+    {
+        "index":  133,
+        "oid":  "679b844ecb",
+        "source_relative":  "annotation/project-generalization/videos/m_i001_v0_legoassemble.mp4",
+        "source_size":  6508578,
+        "dest_name":  "game_gameplayqa_133_m_i001_v0_legoassemble.mp4"
+    },
+    {
+        "index":  134,
+        "oid":  "27b73cbeb3",
+        "source_relative":  "annotation/project-generalization/videos/m_i001_v1_legoassemble.mp4",
+        "source_size":  5407056,
+        "dest_name":  "game_gameplayqa_134_m_i001_v1_legoassemble.mp4"
+    },
+    {
+        "index":  135,
+        "oid":  "3f90430b2d",
+        "source_relative":  "annotation/project-generalization/videos/m_i001_v2_legoassemble.mp4",
+        "source_size":  5221175,
+        "dest_name":  "game_gameplayqa_135_m_i001_v2_legoassemble.mp4"
+    },
+    {
+        "index":  136,
+        "oid":  "883033ae54",
+        "source_relative":  "annotation/project-generalization/videos/s_i000_v0_carcollision.mp4",
+        "source_size":  16327370,
+        "dest_name":  "game_gameplayqa_136_s_i000_v0_carcollision.mp4"
+    },
+    {
+        "index":  137,
+        "oid":  "2bf3978901",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i001_v0_arcraider_2617443894.mp4",
+        "source_size":  62298966,
+        "dest_name":  "game_gameplayqa_137_m_i001_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  138,
+        "oid":  "66f2e7cc51",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i001_v1_arcraider_2617454253.mp4",
+        "source_size":  61832286,
+        "dest_name":  "game_gameplayqa_138_m_i001_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  139,
+        "oid":  "e62941bdac",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i001_v2_arcraider_2617461450.mp4",
+        "source_size":  53964384,
+        "dest_name":  "game_gameplayqa_139_m_i001_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  140,
+        "oid":  "a54d1a1d35",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i002_v0_arcraider_2617443894.mp4",
+        "source_size":  63623850,
+        "dest_name":  "game_gameplayqa_140_m_i002_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  141,
+        "oid":  "9147fae017",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i002_v1_arcraider_2617454253.mp4",
+        "source_size":  60641490,
+        "dest_name":  "game_gameplayqa_141_m_i002_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  142,
+        "oid":  "537c1b4bd6",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i002_v2_arcraider_2617461450.mp4",
+        "source_size":  55662433,
+        "dest_name":  "game_gameplayqa_142_m_i002_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  143,
+        "oid":  "a3b91c43e6",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i003_v0_arcraider_2617443894.mp4",
+        "source_size":  54456415,
+        "dest_name":  "game_gameplayqa_143_m_i003_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  144,
+        "oid":  "89554f505b",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i003_v1_arcraider_2617454253.mp4",
+        "source_size":  35584499,
+        "dest_name":  "game_gameplayqa_144_m_i003_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  145,
+        "oid":  "3f43f23972",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i003_v2_arcraider_2617461450.mp4",
+        "source_size":  42279892,
+        "dest_name":  "game_gameplayqa_145_m_i003_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  146,
+        "oid":  "085a172bf9",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i004_v0_arcraider_2617443894.mp4",
+        "source_size":  72004809,
+        "dest_name":  "game_gameplayqa_146_m_i004_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  147,
+        "oid":  "b7fb99e914",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i004_v1_arcraider_2617454253.mp4",
+        "source_size":  46901225,
+        "dest_name":  "game_gameplayqa_147_m_i004_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  148,
+        "oid":  "cf870d107b",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i004_v2_arcraider_2617461450.mp4",
+        "source_size":  48468441,
+        "dest_name":  "game_gameplayqa_148_m_i004_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  149,
+        "oid":  "1a51f8464d",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i005_v0_arcraider_2617443894.mp4",
+        "source_size":  51996709,
+        "dest_name":  "game_gameplayqa_149_m_i005_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  150,
+        "oid":  "a2a65560a9",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i005_v1_arcraider_2617454253.mp4",
+        "source_size":  44204397,
+        "dest_name":  "game_gameplayqa_150_m_i005_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  151,
+        "oid":  "f0db6e9df4",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i005_v2_arcraider_2617461450.mp4",
+        "source_size":  35291414,
+        "dest_name":  "game_gameplayqa_151_m_i005_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  152,
+        "oid":  "b74e63be8b",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i006_v0_arcraider_2617443894.mp4",
+        "source_size":  45571195,
+        "dest_name":  "game_gameplayqa_152_m_i006_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  153,
+        "oid":  "d8275b479e",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i006_v1_arcraider_2617454253.mp4",
+        "source_size":  49246089,
+        "dest_name":  "game_gameplayqa_153_m_i006_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  154,
+        "oid":  "5e25e21de2",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i006_v2_arcraider_2617461450.mp4",
+        "source_size":  41528581,
+        "dest_name":  "game_gameplayqa_154_m_i006_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  155,
+        "oid":  "786948acd2",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i007_v0_arcraider_2617443894.mp4",
+        "source_size":  53640270,
+        "dest_name":  "game_gameplayqa_155_m_i007_v0_arcraider_2617443894.mp4"
+    },
+    {
+        "index":  156,
+        "oid":  "062f60d0b8",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i007_v1_arcraider_2617454253.mp4",
+        "source_size":  47381876,
+        "dest_name":  "game_gameplayqa_156_m_i007_v1_arcraider_2617454253.mp4"
+    },
+    {
+        "index":  157,
+        "oid":  "e815804ad9",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i007_v2_arcraider_2617461450.mp4",
+        "source_size":  42931313,
+        "dest_name":  "game_gameplayqa_157_m_i007_v2_arcraider_2617461450.mp4"
+    },
+    {
+        "index":  158,
+        "oid":  "113457fdbd",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i008_v0_battlefield_2603519306.mp4",
+        "source_size":  66027983,
+        "dest_name":  "game_gameplayqa_158_m_i008_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  159,
+        "oid":  "d3de70ef18",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i008_v1_battlefield_2603520885.mp4",
+        "source_size":  54889072,
+        "dest_name":  "game_gameplayqa_159_m_i008_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  160,
+        "oid":  "3275bba6b5",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i008_v2_battlefield_2603535141.mp4",
+        "source_size":  55505184,
+        "dest_name":  "game_gameplayqa_160_m_i008_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  161,
+        "oid":  "ecdf4ea232",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i008_v3_battlefield_2603537506.mp4",
+        "source_size":  79031222,
+        "dest_name":  "game_gameplayqa_161_m_i008_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  162,
+        "oid":  "9b1042ee4d",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i009_v0_battlefield_2603519306.mp4",
+        "source_size":  69171617,
+        "dest_name":  "game_gameplayqa_162_m_i009_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  163,
+        "oid":  "1c16dd4088",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i009_v1_battlefield_2603520885.mp4",
+        "source_size":  56318420,
+        "dest_name":  "game_gameplayqa_163_m_i009_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  164,
+        "oid":  "abbe294b13",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i009_v2_battlefield_2603535141.mp4",
+        "source_size":  50141018,
+        "dest_name":  "game_gameplayqa_164_m_i009_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  165,
+        "oid":  "7e24fb0919",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i009_v3_battlefield_2603537506.mp4",
+        "source_size":  77453461,
+        "dest_name":  "game_gameplayqa_165_m_i009_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  166,
+        "oid":  "47c6fdb607",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i010_v0_battlefield_2603519306.mp4",
+        "source_size":  64483369,
+        "dest_name":  "game_gameplayqa_166_m_i010_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  167,
+        "oid":  "87ae3d498d",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i010_v1_battlefield_2603520885.mp4",
+        "source_size":  51809105,
+        "dest_name":  "game_gameplayqa_167_m_i010_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  168,
+        "oid":  "52d13d1bf6",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i010_v2_battlefield_2603535141.mp4",
+        "source_size":  55410433,
+        "dest_name":  "game_gameplayqa_168_m_i010_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  169,
+        "oid":  "aebc4f856e",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i010_v3_battlefield_2603537506.mp4",
+        "source_size":  71792560,
+        "dest_name":  "game_gameplayqa_169_m_i010_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  170,
+        "oid":  "e03c58be62",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i011_v0_battlefield_2603519306.mp4",
+        "source_size":  72838379,
+        "dest_name":  "game_gameplayqa_170_m_i011_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  171,
+        "oid":  "5478426111",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i011_v1_battlefield_2603520885.mp4",
+        "source_size":  63337508,
+        "dest_name":  "game_gameplayqa_171_m_i011_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  172,
+        "oid":  "7cdc7ae2c3",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i011_v2_battlefield_2603535141.mp4",
+        "source_size":  60578435,
+        "dest_name":  "game_gameplayqa_172_m_i011_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  173,
+        "oid":  "d483b143d7",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i011_v3_battlefield_2603537506.mp4",
+        "source_size":  97098983,
+        "dest_name":  "game_gameplayqa_173_m_i011_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  174,
+        "oid":  "19fd8c9ef8",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i012_v0_battlefield_2603519306.mp4",
+        "source_size":  61115830,
+        "dest_name":  "game_gameplayqa_174_m_i012_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  175,
+        "oid":  "6041e01222",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i012_v1_battlefield_2603520885.mp4",
+        "source_size":  54830379,
+        "dest_name":  "game_gameplayqa_175_m_i012_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  176,
+        "oid":  "4625caeb2f",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i012_v2_battlefield_2603535141.mp4",
+        "source_size":  48477662,
+        "dest_name":  "game_gameplayqa_176_m_i012_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  177,
+        "oid":  "460bad35ed",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i012_v3_battlefield_2603537506.mp4",
+        "source_size":  57741536,
+        "dest_name":  "game_gameplayqa_177_m_i012_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  178,
+        "oid":  "693b1300c0",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i013_v0_battlefield_2603519306.mp4",
+        "source_size":  66403324,
+        "dest_name":  "game_gameplayqa_178_m_i013_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  179,
+        "oid":  "0689fb80c5",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i013_v1_battlefield_2603520885.mp4",
+        "source_size":  55016271,
+        "dest_name":  "game_gameplayqa_179_m_i013_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  180,
+        "oid":  "37fcd2e164",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i013_v2_battlefield_2603535141.mp4",
+        "source_size":  56143647,
+        "dest_name":  "game_gameplayqa_180_m_i013_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  181,
+        "oid":  "f3fbd66d7f",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i013_v3_battlefield_2603537506.mp4",
+        "source_size":  66435278,
+        "dest_name":  "game_gameplayqa_181_m_i013_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  182,
+        "oid":  "7593375d98",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i014_v0_battlefield_2603519306.mp4",
+        "source_size":  74735921,
+        "dest_name":  "game_gameplayqa_182_m_i014_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  183,
+        "oid":  "d48d89575f",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i014_v1_battlefield_2603520885.mp4",
+        "source_size":  52574116,
+        "dest_name":  "game_gameplayqa_183_m_i014_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  184,
+        "oid":  "dd55158eb7",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i014_v2_battlefield_2603535141.mp4",
+        "source_size":  57173240,
+        "dest_name":  "game_gameplayqa_184_m_i014_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  185,
+        "oid":  "870855fc19",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i014_v3_battlefield_2603537506.mp4",
+        "source_size":  59325512,
+        "dest_name":  "game_gameplayqa_185_m_i014_v3_battlefield_2603537506.mp4"
+    },
+    {
+        "index":  186,
+        "oid":  "187ad176fe",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i015_v0_battlefield_2603519306.mp4",
+        "source_size":  76548620,
+        "dest_name":  "game_gameplayqa_186_m_i015_v0_battlefield_2603519306.mp4"
+    },
+    {
+        "index":  187,
+        "oid":  "dbbfae491b",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i015_v1_battlefield_2603520885.mp4",
+        "source_size":  55294888,
+        "dest_name":  "game_gameplayqa_187_m_i015_v1_battlefield_2603520885.mp4"
+    },
+    {
+        "index":  188,
+        "oid":  "6b230a31dd",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i015_v2_battlefield_2603535141.mp4",
+        "source_size":  60628701,
+        "dest_name":  "game_gameplayqa_188_m_i015_v2_battlefield_2603535141.mp4"
+    },
+    {
+        "index":  189,
+        "oid":  "3056861f5c",
+        "source_relative":  "annotation/project-multi-batch1/videos/m_i015_v3_battlefield_2603537506.mp4",
+        "source_size":  82365274,
+        "dest_name":  "game_gameplayqa_189_m_i015_v3_battlefield_2603537506.mp4"
+    }
+]

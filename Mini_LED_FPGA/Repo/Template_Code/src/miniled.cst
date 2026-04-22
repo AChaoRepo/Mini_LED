@@ -1,0 +1,111 @@
+//Copyright (C)2014-2024 Gowin Semiconductor Corporation.
+//All rights reserved. 
+//File Title: Physical Constraints file
+//Tool Version: V1.9.10.02
+//Part Number: GW2A-LV55PG484C8/I7
+//Device: GW2A-55
+//Created Time: Fri 11 08 17:59:17 2024
+
+// -----------------------------------------------------------------------------
+// 约束说明
+// -----------------------------------------------------------------------------
+// 本文件将 miniled_top.v 中的逻辑端口绑定到 GW2A-55 核心板的实际引脚。
+//
+// 信号分组：
+// 1. 输出到 LCD/TCON 的 LVDS 视频：
+//    O_clkout_p/n, O_dout_p/n[3:0]
+// 2. 来自信号源/适配板的 LVDS 输入：
+//    I_clkin_p/n, I_din_p/n[3:0]
+// 3. 背光驱动数字输出：
+//    LE, DCLK, SDI, GCLK, scan1~scan4
+// 4. 用户/调试/模式选择信号：
+//    O_led[3:0], led_mode[1:0], max_mode, ave_mode, cor_mode
+// 5. 传感器与板级控制信号：
+//    sda, scl, I_clk, I_rst_n
+//
+// 说明：
+// - 差分端口只在正端名字上进行约束，是因为 Gowin CST 会根据位置元组
+//   自动展开整对差分引脚。
+// - IO 标准与 Bank 电压要与底板/核心板原理图保持一致。
+// -----------------------------------------------------------------------------
+
+// LVDS 视频输出链路：将重编码后的面板视频流送往 LCD 侧。
+IO_LOC "O_dout_p[3]" C18,C19;
+IO_PORT "O_dout_p[3]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "O_dout_p[2]" A17,B17;
+IO_PORT "O_dout_p[2]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "O_dout_p[1]" C14,C15;
+IO_PORT "O_dout_p[1]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "O_dout_p[0]" A22,B22;
+IO_PORT "O_dout_p[0]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+IO_LOC "O_clkout_p" C9,C10;
+IO_PORT "O_clkout_p" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=2.5;
+
+// LVDS 视频输入链路：FPGA 从信号源侧接收的视频流。
+IO_LOC "I_din_p[3]" A2,A3;
+IO_PORT "I_din_p[3]" IO_TYPE=LVDS25 PULL_MODE=NONE BANK_VCCIO=2.5;
+IO_LOC "I_din_p[2]" B6,A6;
+IO_PORT "I_din_p[2]" IO_TYPE=LVDS25 PULL_MODE=NONE BANK_VCCIO=2.5;
+IO_LOC "I_din_p[1]" A9,A10;
+IO_PORT "I_din_p[1]" IO_TYPE=LVDS25 PULL_MODE=NONE BANK_VCCIO=2.5;
+IO_LOC "I_din_p[0]" A11,A12;
+IO_PORT "I_din_p[0]" IO_TYPE=LVDS25 PULL_MODE=NONE BANK_VCCIO=2.5;
+IO_LOC "I_clkin_p" A15,B15;
+IO_PORT "I_clkin_p" IO_TYPE=LVDS25 PULL_MODE=NONE BANK_VCCIO=2.5;
+
+// AP3216 环境光传感器的 I2C 连接。
+IO_LOC "scl" F22;
+IO_PORT "scl" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+
+// 背光驱动相关的行扫描与串行控制输出。
+IO_LOC "scan4" C21;
+IO_PORT "scan4" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "scan3" B21;
+IO_PORT "scan3" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "scan2" D20;
+IO_PORT "scan2" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "scan1" E20;
+IO_PORT "scan1" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "GCLK" F20;
+IO_PORT "GCLK" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "SDI" F19;
+IO_PORT "SDI" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "DCLK" C20;
+IO_PORT "DCLK" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "LE" N19;
+IO_PORT "LE" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+
+// 面板/调试 LED，用于显示当前背光模式。
+IO_LOC "O_led[3]" T17;
+IO_PORT "O_led[3]" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "O_led[2]" U17;
+IO_PORT "O_led[2]" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "O_led[1]" U19;
+IO_PORT "O_led[1]" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "O_led[0]" U18;
+IO_PORT "O_led[0]" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+IO_LOC "sda" E22;
+IO_PORT "sda" IO_TYPE=LVCMOS25 PULL_MODE=UP DRIVE=8 BANK_VCCIO=2.5;
+
+// Raspberry Pi scene-mode GPIO link after a 3.3 V -> 2.5 V level shifter:
+//   max_mode <- video
+//   ave_mode <- desktop
+//   cor_mode <- mixed
+// The pins remain active-low to match the existing pull-up configuration.
+// led_mode[1:0] stays available for board-level backlight driver mode selection.
+IO_LOC "led_mode[1]" V20;
+IO_PORT "led_mode[1]" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+IO_LOC "led_mode[0]" W20;
+IO_PORT "led_mode[0]" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+IO_LOC "cor_mode" T18;
+IO_PORT "cor_mode" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+IO_LOC "ave_mode" R18;
+IO_PORT "ave_mode" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+IO_LOC "max_mode" U20;
+IO_PORT "max_mode" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;
+
+// 板级全局时钟与复位。
+IO_LOC "I_rst_n" AB3;
+IO_PORT "I_rst_n" IO_TYPE=LVCMOS15 PULL_MODE=UP BANK_VCCIO=1.5;
+IO_LOC "I_clk" M19;
+IO_PORT "I_clk" IO_TYPE=LVCMOS25 PULL_MODE=UP BANK_VCCIO=2.5;

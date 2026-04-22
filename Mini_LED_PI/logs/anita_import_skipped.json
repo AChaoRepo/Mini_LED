@@ -1,0 +1,860 @@
+[
+  {
+    "work": "2023_reels_zixu",
+    "scene": "119_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\2023_reels_zixu__119_a"
+  },
+  {
+    "work": "2023_reels_zixu",
+    "scene": "120_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\2023_reels_zixu__120_a"
+  },
+  {
+    "work": "2023_reels_zixu",
+    "scene": "127_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\2023_reels_zixu__127_a"
+  },
+  {
+    "work": "big_bad_fox",
+    "scene": "210_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\big_bad_fox__210_a"
+  },
+  {
+    "work": "dance",
+    "scene": "221_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dance__221_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "188_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__188_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "192_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__192_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "193_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__193_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "194_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__194_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "195_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__195_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "196_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__196_a"
+  },
+  {
+    "work": "dogmatism",
+    "scene": "198_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\dogmatism__198_a"
+  },
+  {
+    "work": "explosion",
+    "scene": "208_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\explosion__208_a"
+  },
+  {
+    "work": "hero",
+    "scene": "211_a",
+    "reason": "too_few_frames",
+    "frame_count": 1
+  },
+  {
+    "work": "hero",
+    "scene": "212_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__212_a"
+  },
+  {
+    "work": "hero",
+    "scene": "213_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__213_a"
+  },
+  {
+    "work": "hero",
+    "scene": "214_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__214_a"
+  },
+  {
+    "work": "hero",
+    "scene": "215_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__215_a"
+  },
+  {
+    "work": "hero",
+    "scene": "216_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__216_a"
+  },
+  {
+    "work": "hero",
+    "scene": "217_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__217_a"
+  },
+  {
+    "work": "hero",
+    "scene": "218_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hero__218_a"
+  },
+  {
+    "work": "hope",
+    "scene": "15_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__15_a"
+  },
+  {
+    "work": "hope",
+    "scene": "16_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__16_a"
+  },
+  {
+    "work": "hope",
+    "scene": "17_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__17_b"
+  },
+  {
+    "work": "hope",
+    "scene": "18_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__18_a"
+  },
+  {
+    "work": "hope",
+    "scene": "19_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__19_a"
+  },
+  {
+    "work": "hope",
+    "scene": "20_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__20_a"
+  },
+  {
+    "work": "hope",
+    "scene": "21_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__21_a"
+  },
+  {
+    "work": "hope",
+    "scene": "22_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__22_a"
+  },
+  {
+    "work": "hope",
+    "scene": "23_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__23_b"
+  },
+  {
+    "work": "hope",
+    "scene": "24_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__24_a"
+  },
+  {
+    "work": "hope",
+    "scene": "25_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__25_a"
+  },
+  {
+    "work": "hope",
+    "scene": "26_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__26_b"
+  },
+  {
+    "work": "hope",
+    "scene": "27_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__27_a"
+  },
+  {
+    "work": "hope",
+    "scene": "29_a",
+    "reason": "too_few_frames",
+    "frame_count": 6
+  },
+  {
+    "work": "hope",
+    "scene": "30_a",
+    "reason": "too_few_frames",
+    "frame_count": 6
+  },
+  {
+    "work": "hope",
+    "scene": "32_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__32_a"
+  },
+  {
+    "work": "hope",
+    "scene": "33_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__33_a"
+  },
+  {
+    "work": "hope",
+    "scene": "34_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__34_a"
+  },
+  {
+    "work": "hope",
+    "scene": "35_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__35_a"
+  },
+  {
+    "work": "hope",
+    "scene": "36_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__36_a"
+  },
+  {
+    "work": "hope",
+    "scene": "37_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__37_a"
+  },
+  {
+    "work": "hope",
+    "scene": "38_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__38_b"
+  },
+  {
+    "work": "hope",
+    "scene": "39_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "hope",
+    "scene": "40_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__40_a"
+  },
+  {
+    "work": "hope",
+    "scene": "41_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__41_a"
+  },
+  {
+    "work": "hope",
+    "scene": "42_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__42_a"
+  },
+  {
+    "work": "hope",
+    "scene": "43_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "hope",
+    "scene": "44_a",
+    "reason": "too_few_frames",
+    "frame_count": 6
+  },
+  {
+    "work": "hope",
+    "scene": "45_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__45_a"
+  },
+  {
+    "work": "hope",
+    "scene": "46_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__46_a"
+  },
+  {
+    "work": "hope",
+    "scene": "47_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__47_a"
+  },
+  {
+    "work": "hope",
+    "scene": "48_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__48_a"
+  },
+  {
+    "work": "hope",
+    "scene": "49_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "hope",
+    "scene": "50_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__50_a"
+  },
+  {
+    "work": "hope",
+    "scene": "51_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__51_a"
+  },
+  {
+    "work": "hope",
+    "scene": "52_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "hope",
+    "scene": "53_b",
+    "reason": "too_few_frames",
+    "frame_count": 3
+  },
+  {
+    "work": "hope",
+    "scene": "53_c",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "hope",
+    "scene": "54_c",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "hope",
+    "scene": "55_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__55_a"
+  },
+  {
+    "work": "hope",
+    "scene": "56_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__56_a"
+  },
+  {
+    "work": "hope",
+    "scene": "57_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__57_a"
+  },
+  {
+    "work": "hope",
+    "scene": "58_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__58_a"
+  },
+  {
+    "work": "hope",
+    "scene": "59_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__59_a"
+  },
+  {
+    "work": "hope",
+    "scene": "60_a",
+    "reason": "too_few_frames",
+    "frame_count": 2
+  },
+  {
+    "work": "hope",
+    "scene": "61_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "hope",
+    "scene": "62_a",
+    "reason": "too_few_frames",
+    "frame_count": 2
+  },
+  {
+    "work": "hope",
+    "scene": "63_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__63_a"
+  },
+  {
+    "work": "hope",
+    "scene": "64_b",
+    "reason": "too_few_frames",
+    "frame_count": 6
+  },
+  {
+    "work": "hope",
+    "scene": "65_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__65_a"
+  },
+  {
+    "work": "hope",
+    "scene": "66_b",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "hope",
+    "scene": "67_a",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "hope",
+    "scene": "68_b",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "hope",
+    "scene": "69_a",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "hope",
+    "scene": "70_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__70_b"
+  },
+  {
+    "work": "hope",
+    "scene": "71_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__71_a"
+  },
+  {
+    "work": "hope",
+    "scene": "72_a",
+    "reason": "too_few_frames",
+    "frame_count": 3
+  },
+  {
+    "work": "hope",
+    "scene": "73_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__73_b"
+  },
+  {
+    "work": "hope",
+    "scene": "74_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__74_a"
+  },
+  {
+    "work": "hope",
+    "scene": "75_a",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "hope",
+    "scene": "76_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "hope",
+    "scene": "77_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "hope",
+    "scene": "78_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__78_b"
+  },
+  {
+    "work": "hope",
+    "scene": "79_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__79_a"
+  },
+  {
+    "work": "hope",
+    "scene": "80_a",
+    "reason": "too_few_frames",
+    "frame_count": 2
+  },
+  {
+    "work": "hope",
+    "scene": "81_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__81_a"
+  },
+  {
+    "work": "hope",
+    "scene": "82_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__82_a"
+  },
+  {
+    "work": "hope",
+    "scene": "83_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__83_b"
+  },
+  {
+    "work": "hope",
+    "scene": "84_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\hope__84_a"
+  },
+  {
+    "work": "lma_test",
+    "scene": "205_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\lma_test__205_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "0_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__0_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "10_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__10_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "11_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__11_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "12_a",
+    "reason": "too_few_frames",
+    "frame_count": 6
+  },
+  {
+    "work": "mirror",
+    "scene": "13_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__13_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "14_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__14_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "1_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__1_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "2_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__2_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "3_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__3_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "4_a",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "mirror",
+    "scene": "5_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__5_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "6_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__6_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "7_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__7_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "8_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__8_a"
+  },
+  {
+    "work": "mirror",
+    "scene": "9_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\mirror__9_a"
+  },
+  {
+    "work": "pirate",
+    "scene": "204_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\pirate__204_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "100_a",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "polaris",
+    "scene": "101_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__101_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "102_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "polaris",
+    "scene": "103_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "polaris",
+    "scene": "104_a",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "polaris",
+    "scene": "105_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__105_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "106_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__106_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "107_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "polaris",
+    "scene": "108_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "polaris",
+    "scene": "109_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__109_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "110_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__110_b"
+  },
+  {
+    "work": "polaris",
+    "scene": "111_c",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "polaris",
+    "scene": "112_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "polaris",
+    "scene": "113_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "polaris",
+    "scene": "114_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "polaris",
+    "scene": "115_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__115_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "116_a",
+    "reason": "too_few_frames",
+    "frame_count": 7
+  },
+  {
+    "work": "polaris",
+    "scene": "117_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__117_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "118_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__118_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "85_a",
+    "reason": "too_few_frames",
+    "frame_count": 6
+  },
+  {
+    "work": "polaris",
+    "scene": "86_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__86_b"
+  },
+  {
+    "work": "polaris",
+    "scene": "87_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__87_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "88_b",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__88_b"
+  },
+  {
+    "work": "polaris",
+    "scene": "89_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__89_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "90_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__90_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "91_b",
+    "reason": "too_few_frames",
+    "frame_count": 3
+  },
+  {
+    "work": "polaris",
+    "scene": "92_a",
+    "reason": "too_few_frames",
+    "frame_count": 3
+  },
+  {
+    "work": "polaris",
+    "scene": "93_a",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "polaris",
+    "scene": "94_b",
+    "reason": "too_few_frames",
+    "frame_count": 4
+  },
+  {
+    "work": "polaris",
+    "scene": "95_c",
+    "reason": "too_few_frames",
+    "frame_count": 3
+  },
+  {
+    "work": "polaris",
+    "scene": "96_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__96_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "97_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__97_a"
+  },
+  {
+    "work": "polaris",
+    "scene": "98_b",
+    "reason": "too_few_frames",
+    "frame_count": 5
+  },
+  {
+    "work": "polaris",
+    "scene": "99_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\polaris__99_a"
+  },
+  {
+    "work": "sierra_dragon",
+    "scene": "207_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\sierra_dragon__207_a"
+  },
+  {
+    "work": "trapeze_artist",
+    "scene": "219_a",
+    "reason": "cleanup_failed",
+    "temporary_dir": "E:\\CodeX\\Mini_LED_PI\\tmp\\anime_anita\\work_curated\\trapeze_artist__219_a"
+  }
+]

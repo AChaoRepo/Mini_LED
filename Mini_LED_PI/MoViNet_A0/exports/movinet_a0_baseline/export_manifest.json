@@ -1,0 +1,19 @@
+{
+  "run_dir": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/runs/movinet_a0_baseline",
+  "model_path": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/runs/movinet_a0_baseline/best.keras",
+  "classes": [
+    "anime",
+    "game",
+    "movie"
+  ],
+  "num_frames": 8,
+  "resolution": 172,
+  "sample_fps": 4.0,
+  "artifacts": {
+    "labels": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/exports/movinet_a0_baseline/labels.txt",
+    "clip_config": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/exports/movinet_a0_baseline/clip_config.json",
+    "saved_model": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/exports/movinet_a0_baseline/saved_model",
+    "tflite_float32": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/exports/movinet_a0_baseline/model_float32.tflite",
+    "tflite_dynamic": "/home/achao/projects/Mini_LED_PI/MoViNet_A0/exports/movinet_a0_baseline/model_dynamic.tflite"
+  }
+}

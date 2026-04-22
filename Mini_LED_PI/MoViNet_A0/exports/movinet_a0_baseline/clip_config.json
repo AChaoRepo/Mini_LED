@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "anime",
+    "game",
+    "movie"
+  ],
+  "num_frames": 8,
+  "resolution": 172,
+  "channels": 3,
+  "sample_fps": 4.0
+}
